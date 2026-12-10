@@ -50,7 +50,7 @@ O site é estático (HTML, CSS e JS). Vão para o servidor somente `index.html` 
    ```
    DirectoryIndex index.html index.php
    ```
-   Assim a página inicial passa a ser o novo site, e as páginas do WordPress (`/consulta-nio/`, `/wp-admin/` e outras) continuam funcionando.
+   Assim a página inicial passa a ser o novo site. O painel do WordPress (`/wp-admin/`) e as pastas próprias (`consulta-nio`, `viabilidade`, `organizadorplanilhas`) continuam funcionando.
 3. Limpe o cache: no WordPress, plugin **LiteSpeed Cache > Limpar tudo** (se existir); no hPanel, **Desempenho > Gerenciador de cache > Limpar tudo**.
 4. Para desfazer a qualquer momento: apague essa linha do `.htaccess`, e a página inicial antiga volta.
 
@@ -72,6 +72,6 @@ Para que essa página mostre o botão de WhatsApp após "Endereço viável" e o 
 <script src="/js/consulta-nio-addon.js"></script>
 ```
 
-No WordPress: **Páginas > consulta-nio > Editar**, adicione no final um bloco **HTML personalizado** com a linha acima e clique em **Atualizar**. Se a página for feita no Elementor, use o widget **HTML** no lugar do bloco. Outra opção é o plugin gratuito **WPCode**, que insere o código só nessa página.
+No servidor da Facilita Fibra, `/consulta-nio/` é uma pasta própria dentro de `public_html` (não é página do WordPress). Abra a pasta `public_html/consulta-nio`, edite o arquivo principal (`index.html` ou `index.php`) e cole a linha acima logo antes de `</body>`. Salve e limpe o cache.
 
 O script reconhece sozinho os campos de CEP e número e o texto "Endereço viável". Se a sua página usar outras palavras para o resultado negativo, ajuste a lista `textosInviavel` no início do arquivo.
