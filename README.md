@@ -11,6 +11,7 @@ Site de vendas de planos de internet para NIO Internet, TIM Ultra Fibra, VERO, V
 | `js/planos.js` | **Preços, planos, benefícios e números de WhatsApp.** Para atualizar ofertas, mexa só aqui |
 | `js/app.js` | Funcionamento: abas por operadora, consulta de CEP, janela de contratação, WhatsApp |
 | `js/consulta-nio-addon.js` | Complemento para a página atual `/consulta-nio/` |
+| `img/` | Logomarca e ícones da aba do navegador |
 
 ## Regras de negócio aplicadas
 
@@ -27,7 +28,7 @@ Baixe o arquivo `facilitafibra-site.zip`, extraia e dê dois cliques em `index.h
 
 ## Publicação na Hostinger (passo a passo)
 
-O site é estático (HTML, CSS e JS). Vão para o servidor somente `index.html` e as pastas `css/` e `js/` (é o conteúdo do arquivo `facilitafibra-site.zip`).
+O site é estático (HTML, CSS e JS). Vão para o servidor somente `index.html` e as pastas `css/`, `js/` e `img/` (é o conteúdo do arquivo `facilitafibra-site.zip`).
 
 **Etapa 1. Backup**
 1. Entre em hpanel.hostinger.com, abra **Sites** e clique em **Gerenciar** no facilitafibra.com.br.
@@ -36,7 +37,7 @@ O site é estático (HTML, CSS e JS). Vão para o servidor somente `index.html` 
 **Etapa 2. Descobrir se o site atual é WordPress**
 1. Abra **Arquivos > Gerenciador de arquivos** e entre na pasta `public_html`.
 2. Se existirem `wp-config.php` e a pasta `wp-admin`, o site é WordPress: siga o caminho B. Se não, siga o caminho A.
-3. Se já existirem pastas chamadas `css` ou `js` dentro de `public_html`, pare e confira antes de enviar, para não misturar arquivos.
+3. Se já existirem pastas chamadas `css`, `js` ou `img` dentro de `public_html`, pare e confira antes de enviar, para não misturar arquivos.
 
 **Caminho A. Site sem WordPress**
 1. Renomeie o `index.html` atual (se houver) para `index-antigo.html`.
