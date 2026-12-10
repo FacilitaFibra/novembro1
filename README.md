@@ -10,7 +10,7 @@ Site de vendas de planos de internet para NIO Internet, TIM Ultra Fibra, VERO, V
 | `css/style.css` | Visual. As cores da marca ficam no início do arquivo (`:root`) |
 | `js/planos.js` | **Preços, planos, benefícios e números de WhatsApp.** Para atualizar ofertas, mexa só aqui |
 | `js/app.js` | Funcionamento: abas por operadora, consulta de CEP, janela de contratação, WhatsApp |
-| `consulta-nio/consulta-nio-addon.js` | Complemento para a página atual `/consulta-nio/` |
+| `js/consulta-nio-addon.js` | Complemento para a página atual `/consulta-nio/` |
 
 ## Regras de negócio aplicadas
 
@@ -21,23 +21,56 @@ Site de vendas de planos de internet para NIO Internet, TIM Ultra Fibra, VERO, V
 
 O endereço completo é buscado no ViaCEP (serviço público e gratuito). Se o ViaCEP não responder, a regra de SP continua funcionando pela faixa de CEP.
 
-## Publicação
+## Como ver o site no computador
 
-O site é estático (HTML, CSS e JS). Basta enviar `index.html`, `css/` e `js/` para a raiz do domínio:
+Baixe o arquivo `facilitafibra-site.zip`, extraia e dê dois cliques em `index.html`. Ele abre no navegador.
 
-- **Hospedagem com painel (cPanel, Hostinger, Locaweb etc.):** enviar os arquivos para `public_html` pelo gerenciador de arquivos. Faça backup do site atual antes.
-- **Se o site atual for WordPress:** a página `/consulta-nio/` provavelmente é do WordPress. Nesse caso, não apague o WordPress. Opções:
-  - colocar este site em uma página inicial do WordPress usando um bloco "HTML personalizado" (ou o plugin gratuito WPCode); ou
-  - publicar este site na raiz e manter o WordPress respondendo em `/consulta-nio/` (pedir ao suporte da hospedagem).
+## Publicação na Hostinger (passo a passo)
+
+O site é estático (HTML, CSS e JS). Vão para o servidor somente `index.html` e as pastas `css/` e `js/` (é o conteúdo do arquivo `facilitafibra-site.zip`).
+
+**Etapa 1. Backup**
+1. Entre em hpanel.hostinger.com, abra **Sites** e clique em **Gerenciar** no facilitafibra.com.br.
+2. Em **Arquivos > Backups**, gere um backup (ou baixe o mais recente) antes de mudar qualquer coisa.
+
+**Etapa 2. Descobrir se o site atual é WordPress**
+1. Abra **Arquivos > Gerenciador de arquivos** e entre na pasta `public_html`.
+2. Se existirem `wp-config.php` e a pasta `wp-admin`, o site é WordPress: siga o caminho B. Se não, siga o caminho A.
+3. Se já existirem pastas chamadas `css` ou `js` dentro de `public_html`, pare e confira antes de enviar, para não misturar arquivos.
+
+**Caminho A. Site sem WordPress**
+1. Renomeie o `index.html` atual (se houver) para `index-antigo.html`.
+2. Clique em **Enviar** (ícone de seta para cima) e envie `facilitafibra-site.zip` para `public_html`.
+3. Clique com o botão direito no zip, escolha **Extrair** e confirme a pasta `public_html`. Depois apague o zip.
+
+**Caminho B. Site em WordPress (mais provável, por causa da página `/consulta-nio/`)**
+1. Envie `facilitafibra-site.zip` para `public_html` e extraia ali, como no caminho A. O WordPress continua intacto.
+2. Abra o arquivo `.htaccess` em `public_html` (se não aparecer, ative "mostrar arquivos ocultos" nas configurações do gerenciador) e coloque esta linha **no topo**, antes de tudo:
+   ```
+   DirectoryIndex index.html index.php
+   ```
+   Assim a página inicial passa a ser o novo site, e as páginas do WordPress (`/consulta-nio/`, `/wp-admin/` e outras) continuam funcionando.
+3. Limpe o cache: no WordPress, plugin **LiteSpeed Cache > Limpar tudo** (se existir); no hPanel, **Desempenho > Gerenciador de cache > Limpar tudo**.
+4. Para desfazer a qualquer momento: apague essa linha do `.htaccess`, e a página inicial antiga volta.
+
+**Etapa 3. Ativar o complemento na página `/consulta-nio/`** (veja a seção abaixo)
+
+**Etapa 4. Testar**
+1. Abra https://facilitafibra.com.br em uma aba anônima, no computador e no celular.
+2. Teste um CEP de SP (ex.: 01310-100): deve aparecer "Endereço viável para VIVO".
+3. Clique em um plano NIO, consulte e confira se a página `/consulta-nio/` abre com CEP e número preenchidos.
+4. Clique nos botões de WhatsApp e confira se a mensagem chega pronta.
+
+**Para atualizar preços depois:** no Gerenciador de arquivos, abra `public_html/js/planos.js`, clique em **Editar**, altere os valores e salve. Depois limpe o cache.
 
 ## Página de consulta NIO (`/consulta-nio/`)
 
-Para que essa página mostre o botão de WhatsApp após "Endereço viável" e o aviso da VIVO para CEPs de SP, adicione o script `consulta-nio/consulta-nio-addon.js` no fim dessa página:
+Para que essa página mostre o botão de WhatsApp após "Endereço viável" e o aviso da VIVO para CEPs de SP, adicione o script `js/consulta-nio-addon.js` no fim dessa página:
 
 ```html
 <script src="/js/consulta-nio-addon.js"></script>
 ```
 
-(copie o arquivo para a pasta `js/` do servidor) ou cole o conteúdo dele dentro de `<script> ... </script>`. No WordPress, o plugin gratuito **WPCode** permite inserir o código só na página `/consulta-nio/`.
+No WordPress: **Páginas > consulta-nio > Editar**, adicione no final um bloco **HTML personalizado** com a linha acima e clique em **Atualizar**. Se a página for feita no Elementor, use o widget **HTML** no lugar do bloco. Outra opção é o plugin gratuito **WPCode**, que insere o código só nessa página.
 
 O script reconhece sozinho os campos de CEP e número e o texto "Endereço viável". Se a sua página usar outras palavras para o resultado negativo, ajuste a lista `textosInviavel` no início do arquivo.
