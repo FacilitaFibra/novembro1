@@ -53,8 +53,8 @@ window.FF_OPERADORAS = {
   claro: {
     nome: "Claro",
     cor: "#dc2626",
-    resumo: "Internet fibra, TV e móvel para residências e empresas.",
-    observacao: "Ofertas variam por cidade. Fale com um consultor para receber a tabela da sua região."
+    resumo: "Claro Fibra com Globoplay e Claro Multi (fibra + pós): até 40% de desconto, tudo na mesma fatura.",
+    observacao: "Claro Multi: Passaporte Américas (celular em 46 países sem custo adicional), vantagens Claro clube e smartphones 5G com desconto. Ofertas por tempo limitado, sujeitas à disponibilidade na sua cidade."
   }
 };
 
@@ -120,8 +120,22 @@ window.FF_PLANOS = [
     itens: ["Vivo Fibra 700 Mega", "Móvel 100 GB (70 GB + 30 GB de bônus)", "Ligações e SMS inclusos, Vivo Travel Américas", "Gemini grátis por 6 meses", "Cobertura Starlink inclusa"] },
 
   /* ---------------- CLARO ---------------- */
-  { op: "claro", nome: "Claro Fibra", velocidade: "Consulte", preco: null, sobConsulta: true,
-    itens: ["Planos de internet fibra residencial", "Combos com TV e móvel", "Ofertas conforme a sua cidade"] },
-  { op: "claro", nome: "Claro Empresas", velocidade: "Consulte", preco: null, sobConsulta: true,
+  { op: "claro", nome: "Claro Fibra", velocidade: "350 MEGA", preco: 89.9,
+    itens: ["Globoplay incluso", "Wi-Fi e instalação grátis", "Apps inclusos: Claro banca, McAfee e Claro vídeo"] },
+  { op: "claro", nome: "Claro Fibra", velocidade: "750 MEGA", preco: 99.9, selo: "Oferta limitada", destaque: true,
+    itens: ["Globoplay incluso", "Conexão mais rápida com Wi-Fi 6", "Apps inclusos: Claro banca, McAfee e Claro vídeo"] },
+  { op: "claro", nome: "Claro Fibra + Wi-Fi Mesh", velocidade: "750 MEGA", preco: 129.9, selo: "Casa toda",
+    itens: ["Globoplay incluso", "Wi-Fi e instalação grátis", "2 extensores Wi-Fi Mesh: sinal forte em todos os cômodos", "Apps inclusos: Claro banca, McAfee e Claro vídeo"] },
+  { op: "claro", nome: "Claro Multi (Fibra + Pós)", velocidade: "500 MEGA + 100 GB", preco: 129.9, selo: "Oferta limitada",
+    itens: ["Globoplay incluso", "Wi-Fi e instalação grátis", "Claro pós 100 GB com 5G", "Nuvem iCloud+ ou Google One", "Claro tv+ Streamings por 2 meses: Netflix, Prime Video, HBO Max, Disney+ e Apple TV+", "Passaporte Américas"] },
+  { op: "claro", nome: "Claro Multi (Fibra + Pós)", velocidade: "750 MEGA + 100 GB", preco: 159.9, selo: "Claro Multi", destaque: true,
+    itens: ["Globoplay incluso", "Conexão mais rápida com Wi-Fi 6", "Claro pós 100 GB com 5G", "Nuvem iCloud+ ou Google One", "Claro tv+ Streamings por 2 meses: Netflix, Prime Video, HBO Max, Disney+ e Apple TV+", "Passaporte Américas"] },
+  { op: "claro", nome: "Claro Multi (Fibra + Pós)", velocidade: "1 GIGA + 100 GB", preco: 179.9, selo: "Oferta limitada",
+    itens: ["Globoplay incluso", "Conexão mais rápida com Wi-Fi 6", "Claro pós 100 GB com 5G", "Nuvem iCloud+ ou Google One", "Claro tv+ Streamings por 2 meses: Netflix, Prime Video, HBO Max, Disney+ e Apple TV+", "Passaporte Américas"] },
+  { op: "claro", nome: "Claro Fibra + TV", velocidade: "750 MEGA + tv+ Box", preco: 239.9, selo: "Oferta limitada",
+    itens: ["Globoplay incluso", "Conexão mais rápida com Wi-Fi 6", "Claro tv+ Box: mais de 120 canais ao vivo", "Apps no Box: Disney+, Prime Video, Netflix, Globoplay, Apple TV+ e HBO Max", "Apps inclusos: Claro banca, McAfee e Claro vídeo"] },
+  { op: "claro", nome: "Claro Multi + TV", velocidade: "750 MEGA + 100 GB + tv+ Box", preco: 269.9, selo: "Completo",
+    itens: ["Globoplay incluso", "Conexão mais rápida com Wi-Fi 6", "Claro pós 100 GB com 5G", "Nuvem iCloud+ ou Google One", "Claro tv+ Box com Disney+, Prime Video, Netflix, Globoplay, Apple TV+ e HBO Max", "Passaporte Américas"] },
+  { op: "claro", nome: "Claro Empresas", velocidade: "Para CNPJ", preco: null, sobConsulta: true,
     itens: ["Internet para CNPJ", "Linhas móveis para equipe", "Atendimento dedicado para empresas"] }
 ];

@@ -104,7 +104,7 @@
       '<article class="plan' + (p.destaque ? " plan--destaque" : "") + '" style="--c:' + o.cor + '">' +
         (p.selo ? '<span class="plan__selo">' + esc(p.selo) + "</span>" : "") +
         '<div class="plan__op">' + esc(o.nome) + "</div>" +
-        '<h3 class="plan__speed">' + esc(p.velocidade) + "</h3>" +
+        '<h3 class="plan__speed' + (p.velocidade.length > 12 ? " plan__speed--longo" : "") + '">' + esc(p.velocidade).replace(/(\d) (MEGA|GIGA|GB)/g, "$1&nbsp;$2") + "</h3>" +
         '<div class="plan__name">' + esc(p.nome) + "</div>" +
         preco +
         "<ul class=\"plan__list\">" + p.itens.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" +

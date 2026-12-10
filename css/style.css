@@ -152,6 +152,7 @@ a { color: inherit; }
 .plan__selo { position: absolute; top: -12px; right: 1rem; background: var(--c); color: #fff; font-size: .75rem; font-weight: 700; padding: .25rem .75rem; border-radius: 999px; text-transform: uppercase; letter-spacing: .04em; }
 .plan__op { font-size: .78rem; font-weight: 700; color: var(--c); text-transform: uppercase; letter-spacing: .06em; }
 .plan__speed { font-size: 1.9rem; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; margin-top: .2rem; }
+.plan__speed--longo { font-size: 1.45rem; }
 .plan__name { color: var(--cinza); font-weight: 500; font-size: .92rem; }
 .plan__de { margin-top: .8rem; color: var(--cinza); text-decoration: line-through; font-size: .88rem; }
 .plan__price { display: flex; align-items: flex-start; color: var(--c); margin: .2rem 0 .8rem; flex-wrap: wrap; }
