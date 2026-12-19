@@ -1,6 +1,6 @@
 # Como ligar o formulário do site ao Google Formulários
 
-O formulário do site já está pronto. Falta só criar o Google Formulário **na conta Google do Stefanos** e colar os códigos dele no arquivo `js/config.js`. Isso leva cerca de 10 minutos e não exige conhecimento técnico.
+O formulário do site já está pronto. Falta só criar o Google Formulário **na conta Google do Stefanos** e colar o texto gerado no arquivo `js/google-form.js`. Isso leva cerca de 10 minutos e não exige conhecimento técnico.
 
 Existem dois caminhos. O **Caminho A** é o recomendado: um script faz tudo sozinho. O **Caminho B** é manual, para quem preferir não usar script.
 
@@ -29,22 +29,24 @@ Existem dois caminhos. O **Caminho A** é o recomendado: um script faz tudo sozi
 4. Aguarde a mensagem "Execução concluída" no **Registro de execução** (parte de baixo da tela).
 
 ### Etapa 4. Copiar os códigos para o site
-1. No Registro de execução aparece um bloco que começa com `googleForm: {` e termina com `}`. O mesmo texto fica salvo na planilha **Cadastros do site | Stefanos Rojas**, aba **Configuração do site**, célula A3.
-2. Abra o arquivo `js/config.js` do site.
-3. Selecione todo o bloco `googleForm: { ... }` que está lá (do `googleForm:` até o `}` que fecha o bloco, antes do `};` final) e cole o texto copiado no lugar.
-4. Salve o arquivo. Pronto: o formulário do site passa a gravar na planilha.
+1. No Registro de execução aparece um texto que começa com `/* Gerado automaticamente` e termina com `};`. O mesmo texto fica salvo na planilha **Cadastros do site | Stefanos Rojas**, aba **Configuração do site**, célula A3. Copie **todo** o texto.
+2. Abra o arquivo `js/google-form.js` do site (na Hostinger: **Gerenciador de arquivos > public_html > js > google-form.js > Editar**).
+3. **Apague tudo** o que estiver no arquivo (Ctrl + A e depois Delete) e cole o texto copiado (Ctrl + V).
+4. Salve o arquivo e limpe o cache da hospedagem. Pronto: o formulário do site passa a gravar na planilha.
 
-Exemplo de como fica depois de colar (os números serão outros):
+Exemplo de como o arquivo fica depois de colar (os números serão outros):
 
 ```js
-  googleForm: {
-    actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc.../formResponse",
-    campos: {
-      segmento: "entry.123456789",
-      tipoCliente: "entry.987654321",
-      ...
-    }
+/* Gerado automaticamente pelo script criar-formulario.gs em 20/12/2026 10:15. */
+window.SITE_CONFIG = window.SITE_CONFIG || {};
+window.SITE_CONFIG.googleForm = {
+  actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc.../formResponse",
+  campos: {
+    segmento: "entry.123456789",
+    tipoCliente: "entry.987654321",
+    ...
   }
+};
 ```
 
 ### Etapa 5 (opcional, recomendada). Receber e-mail a cada cadastro
@@ -107,8 +109,8 @@ Use este caminho só se não quiser usar o script. Ele dá mais trabalho, porque
 5. O endereço `actionUrl` é o início do link trocando `viewform` por `formResponse`. Exemplo:
    `https://docs.google.com/forms/d/e/1FAIpQLSc.../viewform?...` vira `https://docs.google.com/forms/d/e/1FAIpQLSc.../formResponse`.
 
-### Etapa 3. Preencher o `js/config.js`
-Coloque o `actionUrl` e cada código no campo correspondente, por exemplo `nome: "entry.123456789",`. Salve o arquivo.
+### Etapa 3. Preencher o `js/google-form.js`
+Apague o conteúdo do arquivo e escreva no formato do exemplo da Etapa 4 do Caminho A, com o seu `actionUrl` e uma linha para cada chave da tabela, por exemplo `nome: "entry.123456789",` (a última linha da lista fica sem vírgula). Salve o arquivo.
 
 ---
 

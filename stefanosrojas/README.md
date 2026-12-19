@@ -20,7 +20,8 @@ O site é estático (HTML, CSS e JavaScript): não precisa de WordPress, banco d
 
 | Arquivo | Para que serve |
 |---|---|
-| `js/config.js` | **Único arquivo de edição do dia a dia**: WhatsApp, e-mail, redes sociais e códigos do Google Formulários |
+| `js/config.js` | **Arquivo de edição do dia a dia**: WhatsApp, e-mail e redes sociais |
+| `js/google-form.js` | Ligação com o Google Formulários. Para ligar, apague tudo e cole o texto gerado pelo script do Google |
 | `js/formulario.js` | Formulário dinâmico (muda as perguntas conforme o segmento escolhido) |
 | `js/site.js` | Menu do celular, botões de WhatsApp, contatos do rodapé |
 | `css/style.css` | Visual. As cores da marca ficam no início do arquivo (`:root`) |
@@ -65,7 +66,7 @@ As legendas evitam prometer coberturas não confirmadas: guincho, socorro e assi
 
 ## Primeiros ajustes (antes de publicar)
 
-1. **Formulário:** siga `google-forms/COMO-CRIAR-O-FORMULARIO.md`. Enquanto não for feito, o formulário mostra o aviso "modo de teste" e não grava os cadastros.
+1. **Formulário:** siga `google-forms/COMO-CRIAR-O-FORMULARIO.md` (ou o guia para o cliente `GUIA-FORMULARIO-E-WHATSAPP.pdf`). Enquanto não for feito, o formulário mostra o aviso "modo de teste" e não grava os cadastros.
 2. **WhatsApp e contatos:** em `js/config.js`, preencha `whatsapp` (só números, com 55 e DDD, ex.: `5571999998888`), `email`, `instagram` e `linkedin`. Sem WhatsApp, os botões levam para o formulário e o botão verde flutuante fica escondido.
 3. **Foto:** salve uma foto profissional do Stefanos, em pé (formato retrato), como `img/foto-stefanos.jpg`. Ela aparece sozinha na seção "Quem vai te atender". Sem foto, aparece a logomarca em branco sobre fundo azul.
 

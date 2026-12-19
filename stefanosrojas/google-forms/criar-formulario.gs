@@ -8,7 +8,8 @@
  *   2. Cria a planilha "Cadastros do site | Stefanos Rojas", ligada ao
  *      formulário, onde cada cadastro vira uma linha.
  *   3. Descobre sozinho os códigos de cada pergunta (entry.xxxx) e monta
- *      o texto pronto para colar no arquivo js/config.js do site.
+ *      o texto pronto para colar no arquivo js/google-form.js do site
+ *      (apagar tudo o que estiver no arquivo e colar no lugar).
  *      Esse texto aparece no "Registro de execução" e também na aba
  *      "Configuração do site" da planilha.
  *
@@ -26,7 +27,7 @@ var EMAIL_AVISO = "";
 
 // Chave usada no site  |  Título da pergunta no Google Formulários
 // ATENÇÃO: não altere as chaves da primeira coluna. Elas precisam ser
-// iguais às do arquivo js/config.js.
+// iguais às usadas pelo site (js/formulario.js).
 var CAMPOS = [
   ["segmento",           "Segmento de interesse"],
   ["tipoCliente",        "Tipo de cliente (pessoa física ou empresa)"],
@@ -102,8 +103,8 @@ function criarFormulario() {
   Logger.log("Formulário (edição): " + form.getEditUrl());
   Logger.log("Planilha de cadastros: " + planilha.getUrl());
   Logger.log("============================================================");
-  Logger.log("COPIE O TEXTO ABAIXO E COLE NO ARQUIVO js/config.js DO SITE,");
-  Logger.log("SUBSTITUINDO TODO O BLOCO googleForm: { ... }");
+  Logger.log("COPIE TODO O TEXTO ABAIXO. NO SITE, ABRA O ARQUIVO js/google-form.js,");
+  Logger.log("APAGUE TUDO O QUE ESTIVER LÁ E COLE ESTE TEXTO NO LUGAR.");
   Logger.log("============================================================");
   Logger.log("\n" + bloco);
   Logger.log("============================================================");
@@ -191,21 +192,24 @@ function montarBlocoConfig(form, itens) {
 
   var acao = form.getPublishedUrl().replace(/\/viewform.*$/, "/formResponse");
   var linhas = CAMPOS.map(function (c) {
-    return '      ' + c[0] + ': "' + (codigos[c[0]] || "") + '"';
+    return '    ' + c[0] + ': "' + (codigos[c[0]] || "") + '"';
   });
   return (
-    "  googleForm: {\n" +
-    '    actionUrl: "' + acao + '",\n' +
-    "    campos: {\n" +
+    "/* Gerado automaticamente pelo script criar-formulario.gs em " +
+    Utilities.formatDate(new Date(), Session.getScriptTimeZone(), "dd/MM/yyyy HH:mm") + ". */\n" +
+    "window.SITE_CONFIG = window.SITE_CONFIG || {};\n" +
+    "window.SITE_CONFIG.googleForm = {\n" +
+    '  actionUrl: "' + acao + '",\n' +
+    "  campos: {\n" +
     linhas.join(",\n") + "\n" +
-    "    }\n" +
-    "  }"
+    "  }\n" +
+    "};"
   );
 }
 
 function gravarNaPlanilha(planilha, bloco, form) {
   var aba = planilha.insertSheet("Configuração do site");
-  aba.getRange("A1").setValue("Copie o conteúdo da célula A3 e cole no arquivo js/config.js do site, substituindo o bloco googleForm: { ... }");
+  aba.getRange("A1").setValue("Copie todo o conteúdo da célula A3. No site, abra o arquivo js/google-form.js, apague tudo e cole este texto no lugar.");
   aba.getRange("A2").setValue("Formulário: " + form.getEditUrl());
   aba.getRange("A3").setValue(bloco).setWrap(true).setFontFamily("Courier New");
   aba.setColumnWidth(1, 900);

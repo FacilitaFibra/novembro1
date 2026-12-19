@@ -3,7 +3,7 @@
    Monta o formulário em qualquer elemento com o atributo data-cadastro.
    Use data-segmento="solar", "veicular" ou "residencial" para abrir
    o formulário já no segmento certo.
-   Os dados vão direto para o Google Formulários configurado em js/config.js.
+   Os dados vão direto para o Google Formulários configurado em js/google-form.js.
    Não é preciso editar este arquivo.
    ===================================================================== */
 (function () {
@@ -97,7 +97,7 @@
     raiz.innerHTML =
       (conectado ? "" :
         '<div class="aviso-config" role="note"><strong>Formulário em modo de teste.</strong> Ainda não está ligado ao Google Formulários. ' +
-        'Siga o guia <em>google-forms/COMO-CRIAR-O-FORMULARIO.md</em> e preencha <em>js/config.js</em>.</div>') +
+        'Siga o guia <em>google-forms/COMO-CRIAR-O-FORMULARIO.md</em> e cole o texto gerado em <em>js/google-form.js</em>.</div>') +
       '<form class="cadastro" novalidate>' +
       '<fieldset class="etapa"><legend><span class="etapa__num">1</span> O que você procura?</legend>' +
       '<div class="seg-grid">' + cards + "</div>" +
