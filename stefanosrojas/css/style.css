@@ -146,7 +146,7 @@ p { margin: 0 0 1em; }
 .sobre { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: center; }
 .sobre__foto { position: relative; }
 .sobre__foto-box { position: relative; aspect-ratio: 4 / 5; border-radius: 26px; overflow: hidden; background: linear-gradient(150deg, var(--azul-800), var(--azul-500)); display: grid; place-items: center; box-shadow: var(--sombra-forte); }
-.sobre__foto-box img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+.sobre__foto-box .sobre__foto-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
 .sobre__iniciais { font-family: var(--fonte-titulo); font-weight: 800; font-size: 5.5rem; color: rgba(255, 255, 255, .92); letter-spacing: 2px; }
 .sobre__cracha { position: absolute; left: -18px; bottom: 26px; background: #fff; border-radius: 14px; box-shadow: var(--sombra-forte); padding: 14px 18px; display: flex; gap: 12px; align-items: center; max-width: 290px; }
 .sobre__cracha img { width: 40px; height: 40px; }
@@ -364,3 +364,18 @@ p { margin: 0 0 1em; }
 @media (min-width: 561px) {
   .mosaico .midia:first-child figcaption { top: 0; bottom: auto; padding: 16px 20px 40px; background: linear-gradient(to bottom, rgba(7, 26, 51, .85), rgba(7, 26, 51, 0)); }
 }
+
+/* ---------- selo do representante (logo nos banners) ---------- */
+.selo-marca { display: inline-flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .18); border-radius: 14px; padding: 8px 14px 8px 10px; margin-bottom: 18px; flex-wrap: wrap; }
+.selo-marca img { width: 34px; height: 34px; flex: none; }
+.selo-marca__txt { display: flex; flex-direction: column; line-height: 1.1; }
+.selo-marca__txt strong { font-family: var(--fonte-titulo); font-weight: 800; font-size: .95rem; letter-spacing: .6px; color: #fff; }
+.selo-marca__txt em { font-style: normal; color: var(--amarelo); }
+.selo-marca__txt small { font-family: var(--fonte-titulo); font-size: .64rem; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; color: #b9cde6; margin-top: 3px; }
+.selo-marca__sep { width: 1px; align-self: stretch; background: rgba(255, 255, 255, .22); }
+.selo-marca__extra { font-family: var(--fonte-titulo); font-size: .78rem; font-weight: 700; color: var(--amarelo); letter-spacing: .4px; }
+.sobre__logo { width: 62%; height: auto; }
+.empresa__marca--sr { background: var(--azul-100) !important; }
+.empresa__marca--sr img { width: 36px; height: 36px; }
+.cadastro-logo { width: min(260px, 70%); height: auto; margin: 0 0 18px -6px; }
+@media (max-width: 560px) { .selo-marca__sep { display: none; } .selo-marca__extra { width: 100%; } }

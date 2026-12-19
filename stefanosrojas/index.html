@@ -121,7 +121,7 @@
   <section class="hero">
     <div class="container hero__grade">
       <div class="hero__texto">
-        <span class="selo selo--claro">Agente autorizado</span>
+        <div class="selo-marca"><img src="img/emblema.svg" alt="" width="34" height="34"><span class="selo-marca__txt"><strong>STEFANOS <em>ROJAS</em></strong><small>Agente autorizado</small></span><span class="selo-marca__sep"></span><span class="selo-marca__extra">Geo Solares · Premium Clube</span></div>
         <h1>Economia na conta de luz e <em>proteção para o que é seu</em>, com um só consultor.</h1>
         <p class="lead">Sou Stefanos Rojas, agente credenciado da <strong>Geo Solares Energia Solar</strong> e do <strong>Premium Clube</strong>. Cuido do seu orçamento, da contratação e da orientação depois da adesão, sempre pelos canais oficiais.</p>
         <div class="hero__botoes">
@@ -277,8 +277,8 @@
       <div class="sobre__foto">
         <div class="sobre__foto-box">
           <!-- Para usar a foto do Stefanos, salve a imagem como img/foto-stefanos.jpg (formato retrato) -->
-          <img src="img/foto-stefanos.jpg" alt="Stefanos Rojas, agente autorizado" onerror="this.remove()" width="600" height="750">
-          <span class="sobre__iniciais" aria-hidden="true">SR</span>
+          <img src="img/foto-stefanos.jpg" alt="Stefanos Rojas, agente autorizado" class="sobre__foto-img" onerror="this.remove()" width="600" height="750">
+          <img src="img/logo-stefanos-rojas-vertical-branca.png" alt="" class="sobre__logo" width="764" height="750">
         </div>
         <div class="sobre__cracha">
           <img src="img/emblema.svg" alt="" width="40" height="40">
@@ -306,7 +306,7 @@
       <div class="secao__topo">
         <span class="selo selo--azul">Empresas representadas</span>
         <h2>Parceiras sólidas, atendimento próximo</h2>
-        <p>Informações institucionais com base nos portais oficiais de cada empresa.</p>
+        <p>Informações institucionais das empresas que eu represento. Orçamentos e contratações são feitos comigo, do início ao fim.</p>
       </div>
       <div class="empresas">
         <article class="empresa empresa--solar">
@@ -318,7 +318,7 @@
             <dt>Unidades</dt><dd>Itabuna, Ilhéus e Lauro de Freitas (BA)</dd>
             <dt>CNPJ</dt><dd>23.152.483/0001-45</dd>
           </dl>
-          <a href="https://geosolares.com/" target="_blank" rel="noopener" class="btn btn--contorno">Site oficial da Geo Solares</a>
+          <a href="#cadastro" data-escolher="solar" class="btn btn--primario">Solicitar orçamento de energia solar</a>
         </article>
         <article class="empresa empresa--protecao">
           <div class="empresa__topo"><span class="empresa__marca">PC</span><div><h3>Premium Clube</h3><small>Clube Premium de Autogestão</small></div></div>
@@ -329,7 +329,7 @@
             <dt>Central</dt><dd>4007 2420 · 0800 609 0331</dd>
             <dt>CNPJ</dt><dd>23.577.271/0001-00</dd>
           </dl>
-          <a href="https://premiumclube.org.br/" target="_blank" rel="noopener" class="btn btn--contorno">Site oficial do Premium Clube</a>
+          <a href="#cadastro" data-escolher="veicular" class="btn btn--azul">Solicitar cotação de proteção</a>
         </article>
       </div>
     </div>
@@ -367,6 +367,7 @@
   <section class="secao cadastro-secao" id="cadastro">
     <div class="container cadastro-grade">
       <div class="cadastro-lateral">
+        <img src="img/logo-stefanos-rojas.png" alt="Stefanos Rojas, agente autorizado" class="cadastro-logo" width="1680" height="336">
         <span class="selo">Cadastro rápido</span>
         <h2>Solicite seu orçamento</h2>
         <p>Preencha o cadastro em menos de 2 minutos. Eu analiso seu perfil e retorno com a melhor proposta, sem compromisso.</p>
@@ -411,8 +412,8 @@
         <div>
           <h4>Empresas representadas</h4>
           <ul>
-            <li><a href="https://geosolares.com/" target="_blank" rel="noopener">Geo Solares Energia Solar</a></li>
-            <li><a href="https://premiumclube.org.br/" target="_blank" rel="noopener">Premium Clube</a></li>
+            <li><a href="energia-solar.html">Geo Solares Energia Solar</a></li>
+            <li><a href="protecao-veicular-residencial.html">Premium Clube</a></li>
           </ul>
         </div>
         <div>

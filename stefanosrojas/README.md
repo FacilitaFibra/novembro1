@@ -36,6 +36,7 @@ O site é estático (HTML, CSS e JavaScript): não precisa de WordPress, banco d
 | `img/logo-stefanos-rojas-branca.png` | Horizontal, letras brancas, para fundos escuros |
 | `img/logo-stefanos-rojas-fundo-azul.png` | Horizontal com fundo azul (redes sociais, assinatura de e-mail, prévia de links) |
 | `img/logo-stefanos-rojas-vertical.png` | Vertical, para foto de perfil, cartão e materiais impressos |
+| `img/logo-stefanos-rojas-vertical-branca.png` | Vertical, letras brancas, para fundos escuros (usada no lugar da foto enquanto ela não for enviada) |
 | `img/emblema.svg` | Só o escudo, em vetor (pode ser ampliado sem perder qualidade) |
 | `img/icone-512.png` | Emblema quadrado, para foto de perfil do WhatsApp Business |
 
@@ -66,7 +67,7 @@ As legendas evitam prometer coberturas não confirmadas: guincho, socorro e assi
 
 1. **Formulário:** siga `google-forms/COMO-CRIAR-O-FORMULARIO.md`. Enquanto não for feito, o formulário mostra o aviso "modo de teste" e não grava os cadastros.
 2. **WhatsApp e contatos:** em `js/config.js`, preencha `whatsapp` (só números, com 55 e DDD, ex.: `5571999998888`), `email`, `instagram` e `linkedin`. Sem WhatsApp, os botões levam para o formulário e o botão verde flutuante fica escondido.
-3. **Foto:** salve uma foto profissional do Stefanos, em pé (formato retrato), como `img/foto-stefanos.jpg`. Ela aparece sozinha na seção "Quem vai te atender". Sem foto, aparecem as iniciais "SR".
+3. **Foto:** salve uma foto profissional do Stefanos, em pé (formato retrato), como `img/foto-stefanos.jpg`. Ela aparece sozinha na seção "Quem vai te atender". Sem foto, aparece a logomarca em branco sobre fundo azul.
 
 ## Pontos para confirmar antes de publicar
 
