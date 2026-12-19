@@ -41,6 +41,27 @@ O site é estático (HTML, CSS e JavaScript): não precisa de WordPress, banco d
 
 Conceito: o **escudo** representa a proteção veicular e residencial; o **sol nascendo sobre a placa solar** representa a energia solar. Cores: azul-marinho (confiança) e laranja-dourado (energia).
 
+## Fotos e ilustrações das páginas
+
+As imagens ficam em `img/fotos/`, cada uma em dois formatos: `.webp` (mais leve, usado pelos navegadores modernos) e `.jpg` (reserva para navegadores antigos). Para trocar uma imagem, substitua os dois arquivos mantendo o mesmo nome.
+
+| Imagem | Onde aparece | Contexto dado no site |
+|---|---|---|
+| `solar-casa-ilustracao` | Home, cartão Energia Solar | Casa com placas solares e carro elétrico |
+| `protecao-familia-carro` | Home, cartão Proteção; página Proteção, seção "Para a família" | Proteção do carro da família |
+| `solar-consultoria` | Home, "Atendimento consultivo"; página Solar, "O que eu faço por você" | Proposta explicada com calma |
+| `solar-residencia` | Home, galeria; página Solar, topo | Sistema residencial completo |
+| `protecao-noite-estrada` | Home, galeria; página Proteção, "Assistência 24 horas" | Socorro de madrugada na rodovia |
+| `protecao-familia-casa` | Home, galeria; página Proteção, "Proteção residencial" | Casa protegida, família tranquila |
+| `solar-como-funciona` | Página Solar, "Do telhado à tomada" | Caminho da energia, com 5 passos explicados |
+| `solar-industria` e `solar-empresas-ilustracao` | Página Solar, "Empresas e grandes consumos" | Galpões e estacionamentos gerando energia |
+| `solar-beneficios` | Página Solar, "Vantagens" | Economia e sustentabilidade |
+| `protecao-guincho-estrada` | Página Proteção, topo | Assistência 24h na estrada |
+| `protecao-socorro-mecanico` | Página Proteção, "Assistência 24 horas" | Socorro mecânico no local |
+| `protecao-assistencia-residencial` | Página Proteção, "Proteção residencial" | Imprevistos em casa (confirmar assistências do plano) |
+
+As legendas evitam prometer coberturas não confirmadas: guincho, socorro e assistências residenciais aparecem sempre "conforme o plano".
+
 ## Primeiros ajustes (antes de publicar)
 
 1. **Formulário:** siga `google-forms/COMO-CRIAR-O-FORMULARIO.md`. Enquanto não for feito, o formulário mostra o aviso "modo de teste" e não grava os cadastros.
