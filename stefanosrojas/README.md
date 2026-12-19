@@ -58,6 +58,8 @@ Conceito: o **escudo** representa a proteção veicular e residencial; o **sol n
 
 ## Publicação na Hostinger (domínio novo stefanosrojas.com.br)
 
+Guia ilustrado e mais detalhado: [`PASSO-A-PASSO-HOSTINGER.pdf`](PASSO-A-PASSO-HOSTINGER.pdf). Arquivo pronto para enviar: [`stefanosrojas-site.zip`](stefanosrojas-site.zip) (download direto: https://github.com/facilitafibra/novembro1/raw/claude/serene-bell-q95duz/stefanosrojas/stefanosrojas-site.zip).
+
 **Etapa 1. Domínio e hospedagem**
 1. Se o domínio ainda não estiver registrado, registre no Registro.br ou na própria Hostinger.
 2. No hPanel (hpanel.hostinger.com), em **Sites > Adicionar site**, escolha **Site vazio / Outro** e informe `stefanosrojas.com.br`. Se o plano for o mesmo da Facilita Fibra, ele vira um site adicional.
