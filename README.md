@@ -1,5 +1,7 @@
 # Site Facilita Fibra (facilitafibra.com.br)
 
+> Este repositório também guarda o site **stefanosrojas.com.br**, na pasta [`stefanosrojas/`](stefanosrojas/README.md). Ele é independente do site da Facilita Fibra.
+
 Site de vendas de planos de internet para NIO Internet, TIM Ultra Fibra, VERO, VIVO e Claro.
 
 ## Arquivos
