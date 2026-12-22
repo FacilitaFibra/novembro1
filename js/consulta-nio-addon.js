@@ -16,8 +16,8 @@
 
   var CONFIG = {
     whatsappNioViavel:
-      "https://wa.me/5521959155730?text=Gostaria%20de%20fazer%20a%20contrata%C3%A7%C3%A3o%20para%20internet%20no%20meu%20endere%C3%A7o%20j%C3%A1%20verifiquei%20que%20a%20disponibilidade%20no%20site%2C%20quero%20seguir%20para%20verificar%20a%20aprova%C3%A7%C3%A3o%20e%20agendamento",
-    whatsappVivo: "5521959155730",
+      "https://wa.me/5521959155956?text=Gostaria%20de%20fazer%20a%20contrata%C3%A7%C3%A3o%20para%20internet%20no%20meu%20endere%C3%A7o%20j%C3%A1%20verifiquei%20que%20a%20disponibilidade%20no%20site%2C%20quero%20seguir%20para%20verificar%20a%20aprova%C3%A7%C3%A3o%20e%20agendamento",
+    whatsappVivo: "5521959155956",
     siteVivoPlanos: "https://facilitafibra.com.br/#vivo",
     // Textos (sem acento, em minúsculas) que indicam resultado positivo e negativo
     textosViavel: ["endereco viavel"],
